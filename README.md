@@ -4,6 +4,8 @@ Give your AI app a screenshot and one rough message. Get back a bug report a dev
 
 It's one text file, [`SKILL.md`](skills/bug-report/SKILL.md). Read it before you add it.
 
+To copy or download it, or for the steps in the Claude app: [visualmind.in/tools/bug-report-skill](https://visualmind.in/tools/bug-report-skill?utm_source=github&utm_medium=social&utm_campaign=bug-report-skill).
+
 ## What you give it
 
 > game search is broken on the play page. i clicked Cards, then typed snowman and it says there's no such game but we have it. chrome on my mac.
